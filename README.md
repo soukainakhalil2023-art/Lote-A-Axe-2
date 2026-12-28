@@ -3,9 +3,9 @@
 Débruitage et complétion de séries de capteurs avec un modèle de diffusion (DDPM conditionnel 1D).
 
 **Groupe :** 
-Soukaina khalil 
-Wissal El mamouni 
-Mariam El Ibrahimi 
+Soukaina khalil, 
+Wissal El mamouni, 
+Mariam El Ibrahimi, 
 Nouhayla Et-tamimi
 ## Données
 
