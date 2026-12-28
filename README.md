@@ -1,9 +1,12 @@
-# IA Générative – GPEE | Lot A : émissions CO et NOx d’une turbine à gaz
+# Lot A : émissions CO et NOx d’une turbine à gaz
 
 Débruitage et complétion de séries de capteurs avec un modèle de diffusion (DDPM conditionnel 1D).
 
-**Groupe :** [À COMPLÉTER : noms et pôles]
-
+**Groupe :** 
+Soukaina khalil 
+Wissal El mamouni 
+Mariam El Ibrahimi 
+Nouhayla Et-tamimi
 ## Données
 
 [Gas Turbine CO and NOx Emission Data Set](https://archive.ics.uci.edu/dataset/551) (UCI, id 551), chargé avec `ucimlrepo` : 36 733 mesures, 11 variables, années 2011 à 2015.
